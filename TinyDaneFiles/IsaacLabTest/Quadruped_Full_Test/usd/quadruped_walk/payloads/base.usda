@@ -1,0 +1,956 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "quadruped_full_bench"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpfzxj305s/quadruped_full_bench.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_quadruped_walk_7_30qeta/usdex_quadruped_walk/quadruped_full_bench.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_quadruped_walk_7_30qeta/temp_quadruped_walk/quadruped_walk.usd
+
+
+Generated from Composed Stage of root layer /home/au-robotics-3090/Desktop/TinyDane/IsaacLabTest/Quadruped_Full_Test/usd/quadruped_walk/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "quadruped_full_bench" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "quadruped_full_bench"
+    }
+    kind = "component"
+)
+{
+    float3[] extentsHint = [(-0.11558788, -0.1338003, -0.119558826), (0.19088827, 0.12122113, 0.0507618), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.12299629, -0.1338003, -0.11938191), (0.19088829, 0.12112114, 0.0507118)]
+
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "trunk"
+        {
+            def Xform "trunk" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/trunk>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "FL_hip"
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.0760882773496, 0.0769711352076, 0.0092117995312)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "FL_hip" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/FL_hip>
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "FL_thigh"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.0293, 0.04415, -1.91230097703e-7)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "FL_thigh" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/FL_thigh>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "FL_calf"
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (-0.0576880581674, -6.93889390391e-17, -0.0539730297915)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "FL_calf" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/FL_calf>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Sphere "FL_calf_collision_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.01, -0.01, -0.01), (0.01, 0.01, 0.01)]
+                            uniform token purpose = "guide"
+                            double radius = 0.01
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.0716963116249, -0.0169820944533, -0.0476857291092)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Cube "FL_calf_collision_1" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                            uniform token purpose = "guide"
+                            double size = 1
+                            quatf xformOp:orient = (-0.0733332, 0.0733332, 0.70329386, 0.70329386)
+                            float3 xformOp:scale = (0.09317612, 0.038672157, 0.004)
+                            double3 xformOp:translate = (0.0311726163278, -0.0130820943583, -0.0125368156835)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Cube "FL_thigh_collision_0" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9301152, 2.4371592e-15, -0.36726785, 1.1278565e-14)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0288970342934, -0.0159999999525, -0.0244717595581)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Cube "FL_thigh_collision_1" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9301152, 5.843948e-15, -0.36726785, 2.6507869e-15)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0288970342934, -0.000999999952503, -0.0244717595581)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Cube "FL_hip_collision_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.039559998, 0.022)
+                    double3 xformOp:translate = (0.0492799986407, -0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FL_hip_collision_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.0064000003, 0.0115)
+                    double3 xformOp:translate = (0.00319999701083, -6.5788631487e-10, -8.99990752062e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FL_hip_collision_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.006400004, 0.0115)
+                    double3 xformOp:translate = (0.00959999917746, -6.5788631487e-10, -8.99990762471e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FL_hip_collision_3" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.03956, 0.022)
+                    double3 xformOp:translate = (0.031319999953, -0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FL_hip_collision_4" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5024979, -0.49748954, -0.5024979, -0.49748954)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (0.0292999997765, 0.00290000140071, 0.00787480820738)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FL_hip_collision_5" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.48918235, -0.5105885, 0.48918235, 0.5105885)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (0.0513000002235, 0.00290000140071, 0.0121250005625)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "FR_hip"
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.0760882773496, -0.0896503023119, 0.0092117995312)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "FR_hip" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/FR_hip>
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "FR_thigh"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.0293, -0.04215, 8.67361737988e-16)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "FR_thigh" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/FR_thigh>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "FR_calf"
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (-0.0558614357137, -2.77555756156e-17, -0.0558614357137)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "FR_calf" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/FR_calf>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Sphere "FR_calf_collision_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.01, -0.01, -0.01), (0.01, 0.01, 0.01)]
+                            uniform token purpose = "guide"
+                            double radius = 0.01
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.0589988717068, 0.0151, -0.062732276319)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Cube "FR_calf_collision_1" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                            uniform token purpose = "guide"
+                            double size = 1
+                            quatf xformOp:orient = (-0.15304592, 0.15304592, 0.6903455, 0.6903455)
+                            float3 xformOp:scale = (0.09317612, 0.038672157, 0.004)
+                            double3 xformOp:translate = (0.0275217640542, 0.011000000095, -0.0192732005527)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Cube "FR_thigh_collision_0" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9238795, -3.7793816e-16, -0.38268352, -1.5774187e-17)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0280673148367, 0.0140000000475, -0.0254191157336)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Cube "FR_thigh_collision_1" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9238795, -3.6232208e-16, -0.38268352, 7.7204836e-17)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0280673148367, -0.000999999952503, -0.0254191157336)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Cube "FR_hip_collision_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.039559998, 0.022)
+                    double3 xformOp:translate = (0.0492799986407, 0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FR_hip_collision_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.0064000003, 0.0115)
+                    double3 xformOp:translate = (0.00319999701083, 6.57885176891e-10, -8.99990748593e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FR_hip_collision_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.006400004, 0.0115)
+                    double3 xformOp:translate = (0.00959999917746, 6.57885274036e-10, -8.99990759001e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FR_hip_collision_3" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.03956, 0.022)
+                    double3 xformOp:translate = (0.031319999953, 0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FR_hip_collision_4" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (0.0512999997765, -0.00290000140071, 0.0121250005625)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "FR_hip_collision_5" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, 0.5, -0.5)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (0.0293000002235, -0.00290000140071, 0.00787499943748)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "RL_hip"
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.00556172265044, 0.0769711352076, 0.0092117995312)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "RL_hip" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/RL_hip>
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "RL_thigh"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-0.0387, 0.04415, -1.91230096844e-7)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "RL_thigh" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/RL_thigh>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "RL_calf"
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (-0.0576880581675, 8.32667268469e-16, -0.0539730297915)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "RL_calf" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/RL_calf>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Sphere "RL_calf_collision_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.01, -0.01, -0.01), (0.01, 0.01, 0.01)]
+                            uniform token purpose = "guide"
+                            double radius = 0.01
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.0716963116249, -0.0169820944533, -0.0476857291092)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Cube "RL_calf_collision_1" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                            uniform token purpose = "guide"
+                            double size = 1
+                            quatf xformOp:orient = (-0.0733332, 0.0733332, 0.70329386, 0.70329386)
+                            float3 xformOp:scale = (0.09317612, 0.038672157, 0.004)
+                            double3 xformOp:translate = (0.0311726163278, -0.0130820943583, -0.0125368156835)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Cube "RL_thigh_collision_0" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9301152, -1.3575572e-16, -0.36726785, 4.095697e-15)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0288970342934, -0.0159999999525, -0.0244717595581)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Cube "RL_thigh_collision_1" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9301152, 3.2710329e-15, -0.36726785, -4.5320803e-15)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0288970342934, -0.000999999952502, -0.0244717595581)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Cube "RL_hip_collision_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.039559998, 0.022)
+                    double3 xformOp:translate = (-0.0366799986407, -0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RL_hip_collision_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.0064000003, 0.0115)
+                    double3 xformOp:translate = (0.00940000298918, -6.57886259359e-10, -8.99990722572e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RL_hip_collision_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.006400004, 0.0115)
+                    double3 xformOp:translate = (0.00300000082255, -6.57886259359e-10, -8.99990712164e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RL_hip_collision_3" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.03956, 0.022)
+                    double3 xformOp:translate = (-0.018719999953, -0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RL_hip_collision_4" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5023671, 0.49762166, 0.5023671, 0.49762166)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (-0.0387000002235, 0.00290000140071, 0.00787480820738)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RL_hip_collision_5" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.4959853, 0.5039827, -0.4959853, -0.5039827)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (-0.0166999997765, 0.00290000140071, 0.0121250005625)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "RR_hip"
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.00556172265044, -0.0896503023119, 0.0092117995312)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "RR_hip" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/RR_hip>
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "RR_thigh"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-0.0387, -0.04215, 5.46437894933e-16)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "RR_thigh" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/RR_thigh>
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "RR_calf"
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (-0.0558614357137, 6.66133814775e-16, -0.0558614357137)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "RR_calf" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/RR_calf>
+                        )
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Sphere "RR_calf_collision_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.01, -0.01, -0.01), (0.01, 0.01, 0.01)]
+                            uniform token purpose = "guide"
+                            double radius = 0.01
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.0589988717068, 0.0151, -0.062732276319)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Cube "RR_calf_collision_1" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI"]
+                        )
+                        {
+                            float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                            uniform token purpose = "guide"
+                            double size = 1
+                            quatf xformOp:orient = (-0.15304592, 0.15304592, 0.6903455, 0.6903455)
+                            float3 xformOp:scale = (0.09317612, 0.038672157, 0.004)
+                            double3 xformOp:translate = (0.0275217640542, 0.011000000095, -0.0192732005527)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Cube "RR_thigh_collision_0" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9238795, -2.8889723e-15, -0.38268352, -5.9662477e-15)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0280673148367, 0.0140000000475, -0.0254191157336)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Cube "RR_thigh_collision_1" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                        uniform token purpose = "guide"
+                        double size = 1
+                        quatf xformOp:orient = (0.9238795, -2.5445577e-15, -0.38268352, -5.830925e-15)
+                        float3 xformOp:scale = (0.10041484, 0.002, 0.034744866)
+                        double3 xformOp:translate = (-0.0280673148367, -0.000999999952502, -0.0254191157336)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Cube "RR_hip_collision_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.039559998, 0.022)
+                    double3 xformOp:translate = (-0.0366799986407, 0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RR_hip_collision_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.0064000003, 0.0115)
+                    double3 xformOp:translate = (0.00940000298918, 6.57886300992e-10, -8.99990696551e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RR_hip_collision_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.011500001, 0.006400004, 0.0115)
+                    double3 xformOp:translate = (0.00300000082255, 6.57886287114e-10, -8.99990689612e-10)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RR_hip_collision_3" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    float3 xformOp:scale = (0.05592, 0.03956, 0.022)
+                    double3 xformOp:translate = (-0.018719999953, 0.00150000020526, 0.00999999887649)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RR_hip_collision_4" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, -0.5, 0.5)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (-0.0167000002235, -0.00290000140071, 0.0121250005625)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Cube "RR_hip_collision_5" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                    uniform token purpose = "guide"
+                    double size = 1
+                    quatf xformOp:orient = (-0.5, -0.5, 0.5, -0.5)
+                    float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                    double3 xformOp:translate = (-0.0386999997765, -0.00290000140071, 0.00787499943748)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Cube "trunk_collision_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (1.3794023e-12, 0.70710677, -5.954576e-13, 0.70710677)
+                float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                double3 xformOp:translate = (-0.0850117212497, -0.0896503020883, 0.0170867989687)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (1.3794023e-12, 0.70710677, -5.954576e-13, 0.70710677)
+                float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                double3 xformOp:translate = (-0.0850117212497, 0.0769711354311, 0.0170867989687)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.70710677, 6.437628e-13, 0.70710677, -6.437073e-13)
+                float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                double3 xformOp:translate = (0.168138275949, 0.0769711349841, 0.0170867989687)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.70710677, 6.437628e-13, 0.70710677, -6.437073e-13)
+                float3 xformOp:scale = (0.05875, 0.02, 0.045500003)
+                double3 xformOp:translate = (0.168138275949, -0.0896503025354, 0.0170867989687)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.12500067, 0.025, 0.07465)
+                double3 xformOp:translate = (-0.0410867206958, -0.00633977063487, -0.000398927288978)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.12500067, 0.025, 0.07465)
+                double3 xformOp:translate = (0.0415632793042, -0.00633977063487, -0.000398927288979)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.12500067, 0.025, 0.07465)
+                double3 xformOp:translate = (0.124213279304, -0.00633977063487, -0.000398927288979)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.1904402, 0.061505016, 0.022000002)
+                double3 xformOp:translate = (-0.0894117232986, -0.00633958355213, 0.0186592904802)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_8" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.1904402, 0.061505016, 0.022000002)
+                double3 xformOp:translate = (0.172538277998, -0.00633958355213, 0.0186592904802)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_9" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.2016207, 0.03880853, 0.007999999)
+                double3 xformOp:translate = (0.000238277285301, -0.00633958355213, 0.00730703733371)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "trunk_collision_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.5, -0.5, 0.5, 0.5)
+                float3 xformOp:scale = (0.2016207, 0.03880853, 0.007999999)
+                double3 xformOp:translate = (0.0828882774138, -0.00633958355213, 0.00730703733371)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+
+    def Scope "VisualMaterials"
+    {
+    }
+}
+

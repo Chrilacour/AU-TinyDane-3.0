@@ -1,0 +1,2652 @@
+{
+  "frame": "+X forward, +Y left, +Z up",
+  "axes": [
+    {
+      "name": "FL_hip_joint",
+      "parent_group": "RG_trunk",
+      "child_group": "FL_hip",
+      "point_root_m": [
+        0.0760882773495601,
+        0.07697113520759614,
+        0.00921179953120145
+      ],
+      "axis_root": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "selected_occurrence": "Hylster(Mirror) (1):1",
+      "selected_radius_m": 0.005750000000000001,
+      "sign_convention": "Largest root-axis component positive; not servo polarity."
+    },
+    {
+      "name": "FL_thigh_joint",
+      "parent_group": "FL_hip",
+      "child_group": "FL_thigh",
+      "point_root_m": [
+        0.10538827734956019,
+        0.12112113520759554,
+        0.009211608301103747
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly_mirror:2+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000035,
+      "sign_convention": "Largest root-axis component positive; not servo polarity."
+    },
+    {
+      "name": "FL_knee_joint",
+      "parent_group": "FL_thigh",
+      "child_group": "FL_calf",
+      "point_root_m": [
+        0.04770021918211094,
+        0.12112113520759547,
+        -0.044761421490350076
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly_mirror:2+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000002,
+      "sign_convention": "Largest root-axis component positive; not servo polarity."
+    },
+    {
+      "name": "FR_hip_joint",
+      "parent_group": "RG_trunk",
+      "child_group": "FR_hip",
+      "point_root_m": [
+        0.07608827734955968,
+        -0.08965030231186574,
+        0.009211799531201506
+      ],
+      "axis_root": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "selected_occurrence": "22mm leje:1",
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "FR_thigh_joint",
+      "parent_group": "FR_hip",
+      "child_group": "FR_thigh",
+      "point_root_m": [
+        0.10538827734956377,
+        -0.13180030231186596,
+        0.009211799531202373
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly:1+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000035,
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "FR_knee_joint",
+      "parent_group": "FR_thigh",
+      "child_group": "FR_calf",
+      "point_root_m": [
+        0.04952684163582534,
+        -0.13180030231186599,
+        -0.04664963618253586
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly:1+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000002,
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "RL_hip_joint",
+      "parent_group": "RG_trunk",
+      "child_group": "RL_hip",
+      "point_root_m": [
+        -0.0055617226504401955,
+        0.076971135207596,
+        0.009211799531201577
+      ],
+      "axis_root": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "selected_occurrence": "22mm leje:4",
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "RL_thigh_joint",
+      "parent_group": "RL_hip",
+      "child_group": "RL_thigh",
+      "point_root_m": [
+        -0.044261722650436514,
+        0.12112113520759595,
+        0.009211608301104733
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly_mirror:1+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000035,
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "RL_knee_joint",
+      "parent_group": "RL_thigh",
+      "child_group": "RL_calf",
+      "point_root_m": [
+        -0.10194978081788658,
+        0.12112113520759678,
+        -0.04476142149034979
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly_mirror:1+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000002,
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "RR_hip_joint",
+      "parent_group": "RG_trunk",
+      "child_group": "RR_hip",
+      "point_root_m": [
+        -0.005561722650440162,
+        -0.08965030231186573,
+        0.009211799531201624
+      ],
+      "axis_root": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "selected_occurrence": "22mm leje:2",
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "RR_thigh_joint",
+      "parent_group": "RR_hip",
+      "child_group": "RR_thigh",
+      "point_root_m": [
+        -0.04426172265043759,
+        -0.13180030231186607,
+        0.00921179953120217
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly:2+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000035,
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    },
+    {
+      "name": "RR_knee_joint",
+      "parent_group": "RR_thigh",
+      "child_group": "RR_calf",
+      "point_root_m": [
+        -0.10012315836417628,
+        -0.1318003023118654,
+        -0.0466496361825363
+      ],
+      "axis_root": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_occurrence": "ben_subassembly:2+overlaarV2:2",
+      "selected_radius_m": 0.0015000000000000002,
+      "sign_convention": "Largest root-axis component positive; not servo polarity.",
+      "provenance": "Transferred from confirmed FL pivot through matching native CAD component; hip uses shared 22-mm bearing frame."
+    }
+  ],
+  "links": {
+    "trunk": {
+      "mass_kg": 1.1432897641238993,
+      "com_link_m": [
+        0.030654945682662083,
+        -0.004670047996781879,
+        0.00614227636708894
+      ],
+      "inertia_com_kg_m2": [
+        [
+          0.003345223960276116,
+          5.862816416760592e-05,
+          -7.660325001883689e-05
+        ],
+        [
+          5.862816416760592e-05,
+          0.008864364714361306,
+          1.1716439514167024e-05
+        ],
+        [
+          -7.660325001883689e-05,
+          1.1716439514167024e-05,
+          0.011828757869945201
+        ]
+      ],
+      "origin_root_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visual_triangles": 116889,
+      "collision_shapes": 11
+    },
+    "FL_hip": {
+      "mass_kg": 0.16774536551473956,
+      "com_link_m": [
+        0.03740187230534983,
+        0.0022227047434320857,
+        0.009026366404037044
+      ],
+      "inertia_com_kg_m2": [
+        [
+          5.4622983294454865e-05,
+          -7.19819008314893e-07,
+          -5.728987422784547e-06
+        ],
+        [
+          -7.19819008314893e-07,
+          7.114572138992955e-05,
+          -5.1214379458011675e-08
+        ],
+        [
+          -5.728987422784547e-06,
+          -5.1214379458011675e-08,
+          7.28487889378053e-05
+        ]
+      ],
+      "origin_root_m": [
+        0.0760882773495601,
+        0.07697113520759614,
+        0.00921179953120145
+      ],
+      "visual_triangles": 85183,
+      "collision_shapes": 6
+    },
+    "FL_calf": {
+      "mass_kg": 0.026494831995881582,
+      "com_link_m": [
+        0.03350232854751756,
+        -0.013164488534031668,
+        -0.01712567979299586
+      ],
+      "inertia_com_kg_m2": [
+        [
+          9.966428235602954e-06,
+          1.9470156035095756e-06,
+          1.3759664887216874e-05
+        ],
+        [
+          1.9470156035095756e-06,
+          3.422071345868072e-05,
+          -1.1771657908888846e-06
+        ],
+        [
+          1.3759664887216874e-05,
+          -1.1771657908888846e-06,
+          2.5181197796062716e-05
+        ]
+      ],
+      "origin_root_m": [
+        0.04770021918211094,
+        0.12112113520759547,
+        -0.044761421490350076
+      ],
+      "visual_triangles": 75853,
+      "collision_shapes": 2
+    },
+    "FL_thigh": {
+      "mass_kg": 0.027488649807587782,
+      "com_link_m": [
+        -0.022855511371985188,
+        -0.00867712376542247,
+        -0.019842021616602368
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.0941703809080778e-05,
+          2.6782461617174243e-07,
+          -8.751124915659949e-06
+        ],
+        [
+          2.6782461617174243e-07,
+          2.1932874995987232e-05,
+          2.2600306552480768e-07
+        ],
+        [
+          -8.751124915659949e-06,
+          2.2600306552480768e-07,
+          1.3708447982139045e-05
+        ]
+      ],
+      "origin_root_m": [
+        0.10538827734956019,
+        0.12112113520759554,
+        0.009211608301103747
+      ],
+      "visual_triangles": 46161,
+      "collision_shapes": 2
+    },
+    "FR_hip": {
+      "mass_kg": 0.16774536546228558,
+      "com_link_m": [
+        0.037401872742988396,
+        -0.0022218373979250167,
+        0.009026444864260255
+      ],
+      "inertia_com_kg_m2": [
+        [
+          5.46264004957758e-05,
+          7.243482539060356e-07,
+          -5.727433195252796e-06
+        ],
+        [
+          7.243482539060356e-07,
+          7.114571981106763e-05,
+          5.254394746798506e-08
+        ],
+        [
+          -5.727433195252796e-06,
+          5.254394746798506e-08,
+          7.284666345489453e-05
+        ]
+      ],
+      "origin_root_m": [
+        0.07608827734955968,
+        -0.08965030231186574,
+        0.009211799531201506
+      ],
+      "visual_triangles": 85134,
+      "collision_shapes": 6
+    },
+    "FR_thigh": {
+      "mass_kg": 0.027488649807587782,
+      "com_link_m": [
+        -0.02218325769179194,
+        0.006677123765429449,
+        -0.0205922363828462
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.1526406169526728e-05,
+          -2.601704857839708e-07,
+          -8.823743439630522e-06
+        ],
+        [
+          -2.601704857839708e-07,
+          2.1932858971481223e-05,
+          -2.3484530625907512e-07
+        ],
+        [
+          -8.823743439630522e-06,
+          -2.3484530625907512e-07,
+          1.3123729597180581e-05
+        ]
+      ],
+      "origin_root_m": [
+        0.10538827734956377,
+        -0.13180030231186596,
+        0.009211799531202373
+      ],
+      "visual_triangles": 46161,
+      "collision_shapes": 2
+    },
+    "FR_calf": {
+      "mass_kg": 0.026494831995881582,
+      "com_link_m": [
+        0.028743362352735266,
+        0.011118528522641682,
+        -0.024281686197045647
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.684857383555469e-05,
+          -1.6556071644851633e-06,
+          1.570731194082743e-05
+        ],
+        [
+          -1.6556071644851633e-06,
+          3.422899728602903e-05,
+          1.6236470046250284e-06
+        ],
+        [
+          1.570731194082743e-05,
+          1.6236470046250284e-06,
+          1.832108622902442e-05
+        ]
+      ],
+      "origin_root_m": [
+        0.04952684163582534,
+        -0.13180030231186599,
+        -0.04664963618253586
+      ],
+      "visual_triangles": 75853,
+      "collision_shapes": 2
+    },
+    "RL_hip": {
+      "mass_kg": 0.16774536546228558,
+      "com_link_m": [
+        -0.02481386802245869,
+        0.00222270474459646,
+        0.009026366410064506
+      ],
+      "inertia_com_kg_m2": [
+        [
+          5.4622983272227426e-05,
+          1.4089055543618764e-06,
+          3.0474014574402567e-06
+        ],
+        [
+          1.4089055543618764e-06,
+          7.115734588545335e-05,
+          -5.1214375694162964e-08
+        ],
+        [
+          3.047401457440257e-06,
+          -5.1214375694162964e-08,
+          7.286041344987144e-05
+        ]
+      ],
+      "origin_root_m": [
+        -0.0055617226504401955,
+        0.076971135207596,
+        0.009211799531201577
+      ],
+      "visual_triangles": 85134,
+      "collision_shapes": 6
+    },
+    "RL_thigh": {
+      "mass_kg": 0.027488649807587782,
+      "com_link_m": [
+        -0.02285551137198613,
+        -0.008677123765422123,
+        -0.019842021616603076
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.0941703809080793e-05,
+          2.678246161719118e-07,
+          -8.751124915659947e-06
+        ],
+        [
+          2.678246161719118e-07,
+          2.1932874995987225e-05,
+          2.2600306552494532e-07
+        ],
+        [
+          -8.751124915659947e-06,
+          2.2600306552494532e-07,
+          1.3708447982139049e-05
+        ]
+      ],
+      "origin_root_m": [
+        -0.044261722650436514,
+        0.12112113520759595,
+        0.009211608301104733
+      ],
+      "visual_triangles": 46161,
+      "collision_shapes": 2
+    },
+    "RL_calf": {
+      "mass_kg": 0.026494831995881582,
+      "com_link_m": [
+        0.033502328547517335,
+        -0.013164488534032195,
+        -0.017125679792995868
+      ],
+      "inertia_com_kg_m2": [
+        [
+          9.966428235603009e-06,
+          1.947015603509942e-06,
+          1.3759664887216857e-05
+        ],
+        [
+          1.947015603509942e-06,
+          3.422071345868066e-05,
+          -1.1771657908890917e-06
+        ],
+        [
+          1.3759664887216857e-05,
+          -1.1771657908890917e-06,
+          2.5181197796062727e-05
+        ]
+      ],
+      "origin_root_m": [
+        -0.10194978081788658,
+        0.12112113520759678,
+        -0.04476142149034979
+      ],
+      "visual_triangles": 75853,
+      "collision_shapes": 2
+    },
+    "RR_hip": {
+      "mass_kg": 0.16774536551473956,
+      "com_link_m": [
+        -0.02481386795790525,
+        -0.002221837396760948,
+        0.009026444495488475
+      ],
+      "inertia_com_kg_m2": [
+        [
+          5.4625759362310506e-05,
+          -1.413430104044614e-06,
+          3.0527765245499986e-06
+        ],
+        [
+          -1.413430104044614e-06,
+          7.115734640729938e-05,
+          5.254218492521753e-08
+        ],
+        [
+          3.0527765245499986e-06,
+          5.254218492521753e-08,
+          7.285893119027662e-05
+        ]
+      ],
+      "origin_root_m": [
+        -0.005561722650440162,
+        -0.08965030231186573,
+        0.009211799531201624
+      ],
+      "visual_triangles": 85183,
+      "collision_shapes": 6
+    },
+    "RR_thigh": {
+      "mass_kg": 0.027488649807587782,
+      "com_link_m": [
+        -0.02218325769180781,
+        0.006677123765429588,
+        -0.020592236382870006
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.1526406169454803e-05,
+          -2.601704857858594e-07,
+          -8.82374343934674e-06
+        ],
+        [
+          -2.601704857858594e-07,
+          2.1932858971435046e-05,
+          -2.3484530626172665e-07
+        ],
+        [
+          -8.82374343934674e-06,
+          -2.3484530626172665e-07,
+          1.3123729597206228e-05
+        ]
+      ],
+      "origin_root_m": [
+        -0.04426172265043759,
+        -0.13180030231186607,
+        0.00921179953120217
+      ],
+      "visual_triangles": 46161,
+      "collision_shapes": 2
+    },
+    "RR_calf": {
+      "mass_kg": 0.026494831995881582,
+      "com_link_m": [
+        0.028743362352735946,
+        0.011118528522640947,
+        -0.02428168619704603
+      ],
+      "inertia_com_kg_m2": [
+        [
+          1.6848573835554834e-05,
+          -1.6556071644849997e-06,
+          1.5707311940827655e-05
+        ],
+        [
+          -1.6556071644849997e-06,
+          3.422899728602951e-05,
+          1.623647004624875e-06
+        ],
+        [
+          1.5707311940827655e-05,
+          1.623647004624875e-06,
+          1.832108622902469e-05
+        ]
+      ],
+      "origin_root_m": [
+        -0.10012315836417628,
+        -0.1318003023118654,
+        -0.0466496361825363
+      ],
+      "visual_triangles": 75853,
+      "collision_shapes": 2
+    }
+  },
+  "body_assignments": [
+    {
+      "link": "trunk",
+      "path": "CLS6336HV - CLS6336HV:1",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "trunk",
+      "path": "CLS6336HV - CLS6336HV:2",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "trunk",
+      "path": "CLS6336HV - CLS6336HV:3",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "trunk",
+      "path": "CLS6336HV - CLS6336HV:4",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "trunk",
+      "path": "bug:1",
+      "body": "body_001",
+      "mass_kg": 0.14487272323974656,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "trunk",
+      "path": "bug:2",
+      "body": "body_001",
+      "mass_kg": 0.14487272323974656,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "trunk",
+      "path": "bug:3",
+      "body": "body_001",
+      "mass_kg": 0.14487272323974656,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "trunk",
+      "path": "servo_bone:1",
+      "body": "body_002",
+      "mass_kg": 0.04886449199354371,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "trunk",
+      "path": "servo_bone:2",
+      "body": "body_002",
+      "mass_kg": 0.04886449199354371,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "trunk",
+      "path": "servo_bone_1:1",
+      "body": "body_000",
+      "mass_kg": 0.02947130520878611,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "trunk",
+      "path": "servo_bone_1:2",
+      "body": "body_000",
+      "mass_kg": 0.02947130520878611,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "22mm leje:3",
+      "body": "body_029",
+      "mass_kg": 0.014102791061824996,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_hip",
+      "path": "Hylster(Mirror) (1):1",
+      "body": "body_034",
+      "mass_kg": 0.0075909337665926065,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "Hylster(Mirror) (1):1",
+      "body": "body_035",
+      "mass_kg": 0.0005425079851283647,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "Hylster(Mirror) (1):1",
+      "body": "body_036",
+      "mass_kg": 0.0005425079851283643,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "Hylster(Mirror) (1):1",
+      "body": "body_037",
+      "mass_kg": 0.007628377064734102,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "ben_subassembly_mirror:2+CLS6336HV - CLS6336HV:1",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "FL_hip",
+      "path": "ben_subassembly_mirror:2+CLS6336HV - CLS6336HV:2",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "FL_hip",
+      "path": "servo_discPizzadiskinleg - Part 1:3",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "ben_subassembly_mirror:2+servo_discPizzadiskinleg - Part 1:1",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "ben_subassembly_mirror:2+tandhjul2:1+Component2:1",
+      "body": "body_017",
+      "mass_kg": 0.003375878484259686,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "ben_subassembly_mirror:2+tandhjul2:1+Component2:1",
+      "body": "body_018",
+      "mass_kg": 0.001796444674641134,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_hip",
+      "path": "ben_subassembly_mirror:2+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "body": "body_009",
+      "mass_kg": 0.0039958347675559955,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:5",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:5",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:5",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:5",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:5",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:6",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:6",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:6",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:6",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+8mm leje:6",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+Rubberball_for_F7IDK - Part 1:1",
+      "body": "body_028",
+      "mass_kg": 0.00460766922526503,
+      "assumption": "Rubber: assumed 1100 kg/m3"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+fod(Mirror):1",
+      "body": "body_042",
+      "mass_kg": 0.0014633051820317413,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+fod:1",
+      "body": "body_026",
+      "mass_kg": 0.0014633191142771759,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+knee_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+underarm_tandhjul2:1",
+      "body": "body_024",
+      "mass_kg": 0.0016156400935613063,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+underarm_tandhjul2:1",
+      "body": "body_025",
+      "mass_kg": 0.001969787323844212,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_calf",
+      "path": "ben_subassembly_mirror:2+underlaar:1",
+      "body": "body_023",
+      "mass_kg": 0.013784756445004924,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:1",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:1",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:1",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:1",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:1",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:2",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:2",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:2",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:2",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:2",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:3",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:3",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:3",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:3",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:3",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:4",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:4",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:4",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:4",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+8mm leje:4",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+Tension_pulley:1",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+Tension_pulley:2",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+overlaarV2:1",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+overlaarV2:2",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+servo_discPizzadiskinleg - Part 1:2",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+skulder_spacer:1",
+      "body": "body_011",
+      "mass_kg": 0.0003505235031666735,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+skulder_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+tension_pulleyspacerbot:1",
+      "body": "body_020",
+      "mass_kg": 0.0004211746129898925,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+tension_pulleyspacertop:1",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FL_thigh",
+      "path": "ben_subassembly_mirror:2+tension_pulleyspacertop:2",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "22mm leje:1",
+      "body": "body_029",
+      "mass_kg": 0.014102791061824996,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_hip",
+      "path": "Hylster:1",
+      "body": "body_004",
+      "mass_kg": 0.00759093371413851,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "Hylster:1",
+      "body": "body_005",
+      "mass_kg": 0.0005425079851283647,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "Hylster:1",
+      "body": "body_006",
+      "mass_kg": 0.0005425079851283643,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "Hylster:1",
+      "body": "body_007",
+      "mass_kg": 0.007628377064734205,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "ben_subassembly:1+CLS6336HV - CLS6336HV:1",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "FR_hip",
+      "path": "ben_subassembly:1+CLS6336HV - CLS6336HV:2",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "FR_hip",
+      "path": "servo_discPizzadiskinleg - Part 1:1",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "ben_subassembly:1+servo_discPizzadiskinleg - Part 1:1",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "ben_subassembly:1+tandhjul2:1+Component2:1",
+      "body": "body_017",
+      "mass_kg": 0.003375878484259686,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "ben_subassembly:1+tandhjul2:1+Component2:1",
+      "body": "body_018",
+      "mass_kg": 0.001796444674641134,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_hip",
+      "path": "ben_subassembly:1+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "body": "body_009",
+      "mass_kg": 0.0039958347675559955,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:1",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:1",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:1",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:1",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:1",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:2",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:2",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:2",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:2",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:2",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:3",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:3",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:3",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:3",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:3",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:4",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:4",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:4",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:4",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+8mm leje:4",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+Tension_pulley:1",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+Tension_pulley:2",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+overlaarV2:1",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+overlaarV2:2",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+servo_discPizzadiskinleg - Part 1:2",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+skulder_spacer:1",
+      "body": "body_011",
+      "mass_kg": 0.0003505235031666735,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+skulder_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+tension_pulleyspacerbot:1",
+      "body": "body_020",
+      "mass_kg": 0.0004211746129898925,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+tension_pulleyspacertop:1",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_thigh",
+      "path": "ben_subassembly:1+tension_pulleyspacertop:2",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:5",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:5",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:5",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:5",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:5",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:6",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:6",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:6",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:6",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+8mm leje:6",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+Rubberball_for_F7IDK - Part 1:1",
+      "body": "body_028",
+      "mass_kg": 0.00460766922526503,
+      "assumption": "Rubber: assumed 1100 kg/m3"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+fod(Mirror):1",
+      "body": "body_027",
+      "mass_kg": 0.0014633051820317413,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+fod:1",
+      "body": "body_026",
+      "mass_kg": 0.0014633191142771759,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+knee_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+underarm_tandhjul2:1",
+      "body": "body_024",
+      "mass_kg": 0.0016156400935613063,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+underarm_tandhjul2:1",
+      "body": "body_025",
+      "mass_kg": 0.001969787323844212,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "FR_calf",
+      "path": "ben_subassembly:1+underlaar:1",
+      "body": "body_023",
+      "mass_kg": 0.013784756445004924,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "RL_hip",
+      "path": "22mm leje:4",
+      "body": "body_029",
+      "mass_kg": 0.014102791061824996,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_hip",
+      "path": "Hylster(Mirror)(Mirror):1",
+      "body": "body_038",
+      "mass_kg": 0.00759093371413851,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "Hylster(Mirror)(Mirror):1",
+      "body": "body_039",
+      "mass_kg": 0.0005425079851283647,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "Hylster(Mirror)(Mirror):1",
+      "body": "body_040",
+      "mass_kg": 0.0005425079851283643,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "Hylster(Mirror)(Mirror):1",
+      "body": "body_041",
+      "mass_kg": 0.007628377064734205,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "ben_subassembly_mirror:1+CLS6336HV - CLS6336HV:1",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "RL_hip",
+      "path": "ben_subassembly_mirror:1+CLS6336HV - CLS6336HV:2",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "RL_hip",
+      "path": "servo_discPizzadiskinleg - Part 1:4",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "ben_subassembly_mirror:1+servo_discPizzadiskinleg - Part 1:1",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "ben_subassembly_mirror:1+tandhjul2:1+Component2:1",
+      "body": "body_017",
+      "mass_kg": 0.003375878484259686,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "ben_subassembly_mirror:1+tandhjul2:1+Component2:1",
+      "body": "body_018",
+      "mass_kg": 0.001796444674641134,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_hip",
+      "path": "ben_subassembly_mirror:1+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "body": "body_009",
+      "mass_kg": 0.0039958347675559955,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:1",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:1",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:1",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:1",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:1",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:2",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:2",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:2",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:2",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:2",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:3",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:3",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:3",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:3",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:3",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:4",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:4",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:4",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:4",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+8mm leje:4",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+Tension_pulley:1",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+Tension_pulley:2",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+overlaarV2:1",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+overlaarV2:2",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+servo_discPizzadiskinleg - Part 1:2",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+skulder_spacer:1",
+      "body": "body_011",
+      "mass_kg": 0.0003505235031666735,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+skulder_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+tension_pulleyspacerbot:1",
+      "body": "body_020",
+      "mass_kg": 0.0004211746129898925,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+tension_pulleyspacertop:1",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_thigh",
+      "path": "ben_subassembly_mirror:1+tension_pulleyspacertop:2",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:5",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:5",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:5",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:5",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:5",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:6",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:6",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:6",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:6",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+8mm leje:6",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+Rubberball_for_F7IDK - Part 1:1",
+      "body": "body_028",
+      "mass_kg": 0.00460766922526503,
+      "assumption": "Rubber: assumed 1100 kg/m3"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+fod(Mirror):1",
+      "body": "body_042",
+      "mass_kg": 0.0014633051820317413,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+fod:1",
+      "body": "body_026",
+      "mass_kg": 0.0014633191142771759,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+knee_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+underarm_tandhjul2:1",
+      "body": "body_024",
+      "mass_kg": 0.0016156400935613063,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+underarm_tandhjul2:1",
+      "body": "body_025",
+      "mass_kg": 0.001969787323844212,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RL_calf",
+      "path": "ben_subassembly_mirror:1+underlaar:1",
+      "body": "body_023",
+      "mass_kg": 0.013784756445004924,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "RR_hip",
+      "path": "22mm leje:2",
+      "body": "body_029",
+      "mass_kg": 0.014102791061824996,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_hip",
+      "path": "Hylster(Mirror):1",
+      "body": "body_030",
+      "mass_kg": 0.0075909337665926065,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "Hylster(Mirror):1",
+      "body": "body_031",
+      "mass_kg": 0.0005425079851283647,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "Hylster(Mirror):1",
+      "body": "body_032",
+      "mass_kg": 0.0005425079851283643,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "Hylster(Mirror):1",
+      "body": "body_033",
+      "mass_kg": 0.007628377064734102,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "ben_subassembly:2+CLS6336HV - CLS6336HV:1",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "RR_hip",
+      "path": "ben_subassembly:2+CLS6336HV - CLS6336HV:2",
+      "body": "body_003",
+      "mass_kg": 0.063,
+      "assumption": "Servo: supplied 63 g per occurrence"
+    },
+    {
+      "link": "RR_hip",
+      "path": "servo_discPizzadiskinleg - Part 1:2",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "ben_subassembly:2+servo_discPizzadiskinleg - Part 1:1",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "ben_subassembly:2+tandhjul2:1+Component2:1",
+      "body": "body_017",
+      "mass_kg": 0.003375878484259686,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "ben_subassembly:2+tandhjul2:1+Component2:1",
+      "body": "body_018",
+      "mass_kg": 0.001796444674641134,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_hip",
+      "path": "ben_subassembly:2+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "body": "body_009",
+      "mass_kg": 0.0039958347675559955,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:1",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:1",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:1",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:1",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:1",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:2",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:2",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:2",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:2",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:2",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:3",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:3",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:3",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:3",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:3",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:4",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:4",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:4",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:4",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+8mm leje:4",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+Tension_pulley:1",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+Tension_pulley:2",
+      "body": "body_021",
+      "mass_kg": 0.0008490287478751047,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+overlaarV2:1",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+overlaarV2:2",
+      "body": "body_010",
+      "mass_kg": 0.010274911919864871,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+servo_discPizzadiskinleg - Part 1:2",
+      "body": "body_008",
+      "mass_kg": 0.0010850448624371626,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+skulder_spacer:1",
+      "body": "body_011",
+      "mass_kg": 0.0003505235031666735,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+skulder_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+tension_pulleyspacerbot:1",
+      "body": "body_020",
+      "mass_kg": 0.0004211746129898925,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+tension_pulleyspacertop:1",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_thigh",
+      "path": "ben_subassembly:2+tension_pulleyspacertop:2",
+      "body": "body_022",
+      "mass_kg": 0.00010882842739259298,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:5",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:5",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:5",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:5",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:5",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:6",
+      "body": "body_012",
+      "mass_kg": 0.0004161607967265345,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:6",
+      "body": "body_013",
+      "mass_kg": 0.00022700604051455184,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:6",
+      "body": "body_014",
+      "mass_kg": 2.3031715345256012e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:6",
+      "body": "body_015",
+      "mass_kg": 2.3031715345255728e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+8mm leje:6",
+      "body": "body_016",
+      "mass_kg": 9.877674548426178e-05,
+      "assumption": "Bearing steel: assumed 7850 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+Rubberball_for_F7IDK - Part 1:1",
+      "body": "body_028",
+      "mass_kg": 0.00460766922526503,
+      "assumption": "Rubber: assumed 1100 kg/m3"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+fod(Mirror):1",
+      "body": "body_027",
+      "mass_kg": 0.0014633051820317413,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+fod:1",
+      "body": "body_026",
+      "mass_kg": 0.0014633191142771759,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+knee_spacer_bead:1",
+      "body": "body_019",
+      "mass_kg": 1.4340585065474632e-05,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+underarm_tandhjul2:1",
+      "body": "body_024",
+      "mass_kg": 0.0016156400935613063,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+underarm_tandhjul2:1",
+      "body": "body_025",
+      "mass_kg": 0.001969787323844212,
+      "assumption": "PLA: assumed solid 1240 kg/m3 (including small brackets/spacers/horns)"
+    },
+    {
+      "link": "RR_calf",
+      "path": "ben_subassembly:2+underlaar:1",
+      "body": "body_023",
+      "mass_kg": 0.013784756445004924,
+      "assumption": "Aluminium: assumed 2700 kg/m3"
+    }
+  ],
+  "visual_mesh_reduction": [
+    {
+      "body": "body_000",
+      "original_triangles": 39578,
+      "visual_triangles": 10624
+    },
+    {
+      "body": "body_001",
+      "original_triangles": 166336,
+      "visual_triangles": 17067
+    },
+    {
+      "body": "body_002",
+      "original_triangles": 389292,
+      "visual_triangles": 15642
+    },
+    {
+      "body": "body_003",
+      "original_triangles": 71222,
+      "visual_triangles": 3289
+    },
+    {
+      "body": "body_004",
+      "original_triangles": 18488,
+      "visual_triangles": 3519
+    },
+    {
+      "body": "body_005",
+      "original_triangles": 4320,
+      "visual_triangles": 875
+    },
+    {
+      "body": "body_006",
+      "original_triangles": 4320,
+      "visual_triangles": 857
+    },
+    {
+      "body": "body_007",
+      "original_triangles": 18304,
+      "visual_triangles": 2590
+    },
+    {
+      "body": "body_008",
+      "original_triangles": 13696,
+      "visual_triangles": 2943
+    },
+    {
+      "body": "body_009",
+      "original_triangles": 113684,
+      "visual_triangles": 15812
+    },
+    {
+      "body": "body_010",
+      "original_triangles": 15996,
+      "visual_triangles": 2576
+    },
+    {
+      "body": "body_011",
+      "original_triangles": 45264,
+      "visual_triangles": 2976
+    },
+    {
+      "body": "body_012",
+      "original_triangles": 445360,
+      "visual_triangles": 1968
+    },
+    {
+      "body": "body_013",
+      "original_triangles": 196560,
+      "visual_triangles": 816
+    },
+    {
+      "body": "body_014",
+      "original_triangles": 8640,
+      "visual_triangles": 927
+    },
+    {
+      "body": "body_015",
+      "original_triangles": 8640,
+      "visual_triangles": 820
+    },
+    {
+      "body": "body_016",
+      "original_triangles": 898996,
+      "visual_triangles": 1094
+    },
+    {
+      "body": "body_017",
+      "original_triangles": 198138,
+      "visual_triangles": 21164
+    },
+    {
+      "body": "body_018",
+      "original_triangles": 80502,
+      "visual_triangles": 4760
+    },
+    {
+      "body": "body_019",
+      "original_triangles": 2880,
+      "visual_triangles": 310
+    },
+    {
+      "body": "body_020",
+      "original_triangles": 138252,
+      "visual_triangles": 2102
+    },
+    {
+      "body": "body_021",
+      "original_triangles": 9360,
+      "visual_triangles": 3000
+    },
+    {
+      "body": "body_022",
+      "original_triangles": 25200,
+      "visual_triangles": 2089
+    },
+    {
+      "body": "body_023",
+      "original_triangles": 18828,
+      "visual_triangles": 2936
+    },
+    {
+      "body": "body_024",
+      "original_triangles": 87920,
+      "visual_triangles": 3926
+    },
+    {
+      "body": "body_025",
+      "original_triangles": 95102,
+      "visual_triangles": 5796
+    },
+    {
+      "body": "body_026",
+      "original_triangles": 67104,
+      "visual_triangles": 13227
+    },
+    {
+      "body": "body_027",
+      "original_triangles": 67104,
+      "visual_triangles": 13240
+    },
+    {
+      "body": "body_028",
+      "original_triangles": 128880,
+      "visual_triangles": 25168
+    },
+    {
+      "body": "body_029",
+      "original_triangles": 1355608,
+      "visual_triangles": 23093
+    },
+    {
+      "body": "body_030",
+      "original_triangles": 18488,
+      "visual_triangles": 3507
+    },
+    {
+      "body": "body_031",
+      "original_triangles": 4320,
+      "visual_triangles": 857
+    },
+    {
+      "body": "body_032",
+      "original_triangles": 4320,
+      "visual_triangles": 875
+    },
+    {
+      "body": "body_033",
+      "original_triangles": 18304,
+      "visual_triangles": 2651
+    },
+    {
+      "body": "body_034",
+      "original_triangles": 18488,
+      "visual_triangles": 3507
+    },
+    {
+      "body": "body_035",
+      "original_triangles": 4320,
+      "visual_triangles": 857
+    },
+    {
+      "body": "body_036",
+      "original_triangles": 4320,
+      "visual_triangles": 875
+    },
+    {
+      "body": "body_037",
+      "original_triangles": 18304,
+      "visual_triangles": 2651
+    },
+    {
+      "body": "body_038",
+      "original_triangles": 18488,
+      "visual_triangles": 3519
+    },
+    {
+      "body": "body_039",
+      "original_triangles": 4320,
+      "visual_triangles": 875
+    },
+    {
+      "body": "body_040",
+      "original_triangles": 4320,
+      "visual_triangles": 857
+    },
+    {
+      "body": "body_041",
+      "original_triangles": 18304,
+      "visual_triangles": 2590
+    },
+    {
+      "body": "body_042",
+      "original_triangles": 67104,
+      "visual_triangles": 13240
+    }
+  ],
+  "extra_drive_parts_lumped_in_hip": [
+    "ben_subassembly_mirror:2+servo_discPizzadiskinleg - Part 1:1",
+    "ben_subassembly_mirror:2+tandhjul2:1+Component2:1",
+    "ben_subassembly_mirror:2+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+    "ben_subassembly:1+servo_discPizzadiskinleg - Part 1:1",
+    "ben_subassembly:1+tandhjul2:1+Component2:1",
+    "ben_subassembly:1+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+    "ben_subassembly_mirror:1+servo_discPizzadiskinleg - Part 1:1",
+    "ben_subassembly_mirror:1+tandhjul2:1+Component2:1",
+    "ben_subassembly_mirror:1+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+    "ben_subassembly:2+servo_discPizzadiskinleg - Part 1:1",
+    "ben_subassembly:2+tandhjul2:1+Component2:1",
+    "ben_subassembly:2+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1"
+  ],
+  "mapping_audit": {
+    "layouts": {
+      "FL": [
+        "ben_subassembly_mirror:2+",
+        "Hylster(Mirror) (1):1",
+        3
+      ],
+      "FR": [
+        "ben_subassembly:1+",
+        "Hylster:1",
+        1
+      ],
+      "RL": [
+        "ben_subassembly_mirror:1+",
+        "Hylster(Mirror)(Mirror):1",
+        4
+      ],
+      "RR": [
+        "ben_subassembly:2+",
+        "Hylster(Mirror):1",
+        2
+      ]
+    },
+    "omitted_nested_casings": [
+      "ben_subassembly:1+Hylster:1",
+      "ben_subassembly:2+Hylster:1"
+    ],
+    "assigned_occurrences": 131,
+    "extra_drive_parts_lumped_in_hip": [
+      "ben_subassembly_mirror:2+servo_discPizzadiskinleg - Part 1:1",
+      "ben_subassembly_mirror:2+tandhjul2:1+Component2:1",
+      "ben_subassembly_mirror:2+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "ben_subassembly:1+servo_discPizzadiskinleg - Part 1:1",
+      "ben_subassembly:1+tandhjul2:1+Component2:1",
+      "ben_subassembly:1+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "ben_subassembly_mirror:1+servo_discPizzadiskinleg - Part 1:1",
+      "ben_subassembly_mirror:1+tandhjul2:1+Component2:1",
+      "ben_subassembly_mirror:1+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1",
+      "ben_subassembly:2+servo_discPizzadiskinleg - Part 1:1",
+      "ben_subassembly:2+tandhjul2:1+Component2:1",
+      "ben_subassembly:2+Tandhjul_Drive3:1+Healical Gear (29L@30.00):1"
+    ]
+  },
+  "note": "Four-leg fixed-base bench test. Estimated full mass; no real actuator calibration. Original left/right CAD reference poses differ.",
+  "estimated_total_mass_kg": 2.030205153291827
+}

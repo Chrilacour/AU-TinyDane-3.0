@@ -1,0 +1,323 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    doc = """Generated from Composed Stage of root layer /tmp/tmpfzxj305s/quadruped_full_bench.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_quadruped_walk_7_30qeta/usdex_quadruped_walk/quadruped_full_bench.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_quadruped_walk_7_30qeta/temp_quadruped_walk/quadruped_walk.usd
+
+
+Generated from Composed Stage of root layer /home/au-robotics-3090/Desktop/TinyDane/IsaacLabTest/Quadruped_Full_Test/usd/quadruped_walk/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Scope "Instances"
+{
+    def Xform "trunk" (
+        prepend references = @./geometries.usd@</Geometries/trunk>
+    )
+    {
+        over "trunk" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/trunk/VisualMaterials/trunk_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "trunk_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/trunk_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "FL_hip" (
+        prepend references = @./geometries.usd@</Geometries/FL_hip>
+    )
+    {
+        over "FL_hip" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/FL_hip/VisualMaterials/FL_hip_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "FL_hip_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_hip_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "FL_thigh" (
+        prepend references = @./geometries.usd@</Geometries/FL_thigh>
+    )
+    {
+        over "FL_thigh" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/FL_thigh/VisualMaterials/FL_thigh_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "FL_thigh_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_thigh_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "FL_calf" (
+        prepend references = @./geometries.usd@</Geometries/FL_calf>
+    )
+    {
+        over "FL_calf" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/FL_calf/VisualMaterials/FL_calf_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "FL_calf_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_calf_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "FR_hip" (
+        prepend references = @./geometries.usd@</Geometries/FR_hip>
+    )
+    {
+        over "FR_hip" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/FR_hip/VisualMaterials/FR_hip_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "FR_hip_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_hip_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "FR_thigh" (
+        prepend references = @./geometries.usd@</Geometries/FR_thigh>
+    )
+    {
+        over "FR_thigh" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/FR_thigh/VisualMaterials/FR_thigh_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "FR_thigh_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_thigh_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "FR_calf" (
+        prepend references = @./geometries.usd@</Geometries/FR_calf>
+    )
+    {
+        over "FR_calf" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/FR_calf/VisualMaterials/FR_calf_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "FR_calf_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_calf_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "RL_hip" (
+        prepend references = @./geometries.usd@</Geometries/RL_hip>
+    )
+    {
+        over "RL_hip" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/RL_hip/VisualMaterials/RL_hip_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "RL_hip_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_hip_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "RL_thigh" (
+        prepend references = @./geometries.usd@</Geometries/RL_thigh>
+    )
+    {
+        over "RL_thigh" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/RL_thigh/VisualMaterials/RL_thigh_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "RL_thigh_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_thigh_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "RL_calf" (
+        prepend references = @./geometries.usd@</Geometries/RL_calf>
+    )
+    {
+        over "RL_calf" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/RL_calf/VisualMaterials/RL_calf_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "RL_calf_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_calf_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "RR_hip" (
+        prepend references = @./geometries.usd@</Geometries/RR_hip>
+    )
+    {
+        over "RR_hip" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/RR_hip/VisualMaterials/RR_hip_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "RR_hip_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_hip_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "RR_thigh" (
+        prepend references = @./geometries.usd@</Geometries/RR_thigh>
+    )
+    {
+        over "RR_thigh" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/RR_thigh/VisualMaterials/RR_thigh_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "RR_thigh_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_thigh_colour>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "RR_calf" (
+        prepend references = @./geometries.usd@</Geometries/RR_calf>
+    )
+    {
+        over "RR_calf" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/RR_calf/VisualMaterials/RR_calf_colour>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "RR_calf_colour" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/FL_calf_colour>
+            )
+            {
+            }
+        }
+    }
+}
+

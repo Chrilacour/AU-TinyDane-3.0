@@ -1,0 +1,5 @@
+Reference-guided gait: 2 Hz, duty 0.60, nominal thigh-to-foot height 0.105 m, swing lift 0.025 m, vx 0.15-0.20 m/s.
+Foot reward: weight 2.0, std 0.025 m; joint reward: weight 1.0, std 0.30 rad.
+Reference foot coordinates are trunk-oriented, not world-space.
+V2 diagonal timing and duration rewards are retained.
+The original V2 task and checkpoints have not been modified.

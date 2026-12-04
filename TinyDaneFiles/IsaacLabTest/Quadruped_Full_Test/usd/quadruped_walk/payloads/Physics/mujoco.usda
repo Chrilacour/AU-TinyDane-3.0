@@ -1,0 +1,553 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "quadruped_full_bench"
+    doc = """Generated from Composed Stage of root layer /tmp/tmpfzxj305s/quadruped_full_bench.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_quadruped_walk_7_30qeta/usdex_quadruped_walk/quadruped_full_bench.usdc
+
+
+Generated from Composed Stage of root layer /tmp/urdf_import_quadruped_walk_7_30qeta/temp_quadruped_walk/quadruped_walk.usd
+
+
+Generated from Composed Stage of root layer /home/au-robotics-3090/Desktop/TinyDane/IsaacLabTest/Quadruped_Full_Test/usd/quadruped_walk/payloads/base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "quadruped_full_bench"
+{
+    over "Physics"
+    {
+        def MjcActuator "FL_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/FL_hip_joint>
+        }
+
+        def MjcActuator "FL_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/FL_thigh_joint>
+        }
+
+        def MjcActuator "FL_knee_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/FL_knee_joint>
+        }
+
+        def MjcActuator "FR_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/FR_hip_joint>
+        }
+
+        def MjcActuator "FR_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/FR_thigh_joint>
+        }
+
+        def MjcActuator "FR_knee_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/FR_knee_joint>
+        }
+
+        def MjcActuator "RL_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/RL_hip_joint>
+        }
+
+        def MjcActuator "RL_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/RL_thigh_joint>
+        }
+
+        def MjcActuator "RL_knee_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/RL_knee_joint>
+        }
+
+        def MjcActuator "RR_hip_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/RR_hip_joint>
+        }
+
+        def MjcActuator "RR_thigh_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/RR_thigh_joint>
+        }
+
+        def MjcActuator "RR_knee_joint_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -0.13962633907794952, -0.05000000074505806, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 3
+            uniform double mjc:forceRange:min = -3
+            uniform double[] mjc:gainPrm = [0.13962633907794952, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </quadruped_full_bench/Physics/RR_knee_joint>
+        }
+
+        over "FL_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "FL_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "FL_knee_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "FR_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "FR_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "FR_knee_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "RL_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "RL_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "RL_knee_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "RR_hip_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "RR_thigh_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+
+        over "RR_knee_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "trunk"
+        {
+            over "FL_hip"
+            {
+                over "FL_thigh"
+                {
+                    over "FL_calf"
+                    {
+                        over "FL_calf"
+                        {
+                        }
+
+                        over "FL_calf_collision_0"
+                        {
+                        }
+
+                        over "FL_calf_collision_1"
+                        {
+                        }
+                    }
+
+                    over "FL_thigh"
+                    {
+                    }
+
+                    over "FL_thigh_collision_0"
+                    {
+                    }
+
+                    over "FL_thigh_collision_1"
+                    {
+                    }
+                }
+
+                over "FL_hip"
+                {
+                }
+
+                over "FL_hip_collision_0"
+                {
+                }
+
+                over "FL_hip_collision_1"
+                {
+                }
+
+                over "FL_hip_collision_2"
+                {
+                }
+
+                over "FL_hip_collision_3"
+                {
+                }
+
+                over "FL_hip_collision_4"
+                {
+                }
+
+                over "FL_hip_collision_5"
+                {
+                }
+            }
+
+            over "FR_hip"
+            {
+                over "FR_thigh"
+                {
+                    over "FR_calf"
+                    {
+                        over "FR_calf"
+                        {
+                        }
+
+                        over "FR_calf_collision_0"
+                        {
+                        }
+
+                        over "FR_calf_collision_1"
+                        {
+                        }
+                    }
+
+                    over "FR_thigh"
+                    {
+                    }
+
+                    over "FR_thigh_collision_0"
+                    {
+                    }
+
+                    over "FR_thigh_collision_1"
+                    {
+                    }
+                }
+
+                over "FR_hip"
+                {
+                }
+
+                over "FR_hip_collision_0"
+                {
+                }
+
+                over "FR_hip_collision_1"
+                {
+                }
+
+                over "FR_hip_collision_2"
+                {
+                }
+
+                over "FR_hip_collision_3"
+                {
+                }
+
+                over "FR_hip_collision_4"
+                {
+                }
+
+                over "FR_hip_collision_5"
+                {
+                }
+            }
+
+            over "RL_hip"
+            {
+                over "RL_thigh"
+                {
+                    over "RL_calf"
+                    {
+                        over "RL_calf"
+                        {
+                        }
+
+                        over "RL_calf_collision_0"
+                        {
+                        }
+
+                        over "RL_calf_collision_1"
+                        {
+                        }
+                    }
+
+                    over "RL_thigh"
+                    {
+                    }
+
+                    over "RL_thigh_collision_0"
+                    {
+                    }
+
+                    over "RL_thigh_collision_1"
+                    {
+                    }
+                }
+
+                over "RL_hip"
+                {
+                }
+
+                over "RL_hip_collision_0"
+                {
+                }
+
+                over "RL_hip_collision_1"
+                {
+                }
+
+                over "RL_hip_collision_2"
+                {
+                }
+
+                over "RL_hip_collision_3"
+                {
+                }
+
+                over "RL_hip_collision_4"
+                {
+                }
+
+                over "RL_hip_collision_5"
+                {
+                }
+            }
+
+            over "RR_hip"
+            {
+                over "RR_thigh"
+                {
+                    over "RR_calf"
+                    {
+                        over "RR_calf"
+                        {
+                        }
+
+                        over "RR_calf_collision_0"
+                        {
+                        }
+
+                        over "RR_calf_collision_1"
+                        {
+                        }
+                    }
+
+                    over "RR_thigh"
+                    {
+                    }
+
+                    over "RR_thigh_collision_0"
+                    {
+                    }
+
+                    over "RR_thigh_collision_1"
+                    {
+                    }
+                }
+
+                over "RR_hip"
+                {
+                }
+
+                over "RR_hip_collision_0"
+                {
+                }
+
+                over "RR_hip_collision_1"
+                {
+                }
+
+                over "RR_hip_collision_2"
+                {
+                }
+
+                over "RR_hip_collision_3"
+                {
+                }
+
+                over "RR_hip_collision_4"
+                {
+                }
+
+                over "RR_hip_collision_5"
+                {
+                }
+            }
+
+            over "trunk"
+            {
+            }
+
+            over "trunk_collision_0"
+            {
+            }
+
+            over "trunk_collision_1"
+            {
+            }
+
+            over "trunk_collision_2"
+            {
+            }
+
+            over "trunk_collision_3"
+            {
+            }
+
+            over "trunk_collision_4"
+            {
+            }
+
+            over "trunk_collision_5"
+            {
+            }
+
+            over "trunk_collision_6"
+            {
+            }
+
+            over "trunk_collision_7"
+            {
+            }
+
+            over "trunk_collision_8"
+            {
+            }
+
+            over "trunk_collision_9"
+            {
+            }
+
+            over "trunk_collision_10"
+            {
+            }
+        }
+    }
+
+    over "Materials"
+    {
+    }
+
+    over "VisualMaterials"
+    {
+    }
+}
+
