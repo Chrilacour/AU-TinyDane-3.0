@@ -1,0 +1,38 @@
+import time
+from adafruit_servokit import ServoKit
+
+kit = ServoKit(channels=16, address=0x41)
+kit.servo[13].actuation_range = 120
+kit.servo[14].actuation_range = 120
+kit.servo[15].actuation_range = 120
+
+SERVOS = [13, 14, 15]
+MIN_ANGLE = 0
+MAX_ANGLE = 120
+
+while True:
+    user_input = input(f"Enter 3 angles for servos 0 1 2 ({MIN_ANGLE}-{MAX_ANGLE}, e.g. 90 45 120), or 'q' to quit: ").strip()
+
+    if user_input.lower() == "q":
+        break
+
+    parts = user_input.replace(",", " ").split()
+
+    if len(parts) != 3:
+        print("Please enter exactly 3 numbers.")
+        continue
+
+    try:
+        angles = [float(p) for p in parts]
+    except ValueError:
+        print("Please enter numbers only.")
+        continue
+
+    if not all(MIN_ANGLE <= a <= MAX_ANGLE for a in angles):
+        print(f"All angles must be between {MIN_ANGLE} and {MAX_ANGLE}.")
+        continue
+
+    for servo, angle in zip(SERVOS, angles):
+        kit.servo[servo].angle = angle
+
+    time.sleep(0.5)  # give the servos time to move

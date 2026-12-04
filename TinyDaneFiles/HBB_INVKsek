@@ -1,0 +1,192 @@
+import math
+import time
+from adafruit_servokit import ServoKit
+
+kit = ServoKit(channels=16, address=0x40)
+kit.servo[4].actuation_range = 120
+kit.servo[5].actuation_range = 120
+kit.servo[6].actuation_range = 120
+
+# Servo channels: 0 = thigh (TA), 1 = knee (KA), 2 = hip
+THIGH_CH, KNEE_CH, HIP_CH = 4, 5, 6
+
+# Servo angle [deg] at the 0-position. Determine experimentally.
+OFFSET_1 = 72   # thigh servo
+OFFSET_2 = 115  # knee servo
+OFFSET_3 = 80   # hip servo
+
+# Joint angles (from the IK equations) at the pose where the offsets were
+# measured: leg straight and hanging vertically down.
+THETA0_REF = 90
+THETA1_REF = 0
+
+# Leg dimensions [mm]
+L1 = 79
+L2 = 85
+L_OH = 24
+
+# Pause between each (interpolated) step [s]. Smaller = faster movement.
+STEP_DELAY = 0.012
+
+# Extra pause when a real waypoint is reached [s]. 0 = keep moving smoothly.
+WAYPOINT_PAUSE = 0.0
+
+
+def clamp(angle, lo=0, hi=120):
+    """Limit a servo command to the actuation range."""
+    limited = max(lo, min(hi, angle))
+    if limited != angle:
+        print(f"  warning: {angle:.2f} clamped to {limited}")
+    return limited
+
+
+def inverse_kinematics(x, y, z):
+    """Return joint angles (theta0 thigh, theta1 knee, theta2 hip) in degrees."""
+    L_htg = math.sqrt((z+L_OH)**2 + y**2 + x**2)
+    L_ltg = math.sqrt(L_htg**2 - L_OH**2)
+
+    alpha = math.degrees(math.acos((L1**2 + L_ltg**2 - L2**2) / (2 * L1 * L_ltg)))
+    beta = math.degrees(math.acos((L2**2 + L1**2 - L_ltg**2) / (2 * L2 * L1)))
+    gamma = math.degrees(math.acos(x / L_ltg))
+
+    theta0 = gamma + alpha                      # thigh angle
+    theta1 = 180 - beta                         # knee angle
+    theta2 = math.degrees(math.atan(z / y))     # CHANGE in hip angle
+    return theta0, theta1, theta2
+
+
+def joints_to_servos(theta0, theta1, theta2):
+    """Convert joint angles to servo commands (degrees).
+
+    Forward relations (from the 0-position):
+        d_theta0 = -dTA
+        d_theta1 = -(35/39) * (dKA + dTA)
+    Inverted:
+        dTA = -d_theta0
+        dKA = -(39/35) * d_theta1 - dTA
+    """
+    d_theta0 = theta0 - THETA0_REF
+    d_theta1 = theta1 - THETA1_REF
+
+    dTA = -d_theta0
+    dKA = -(39 / 35) * d_theta1 - dTA
+
+    TA = OFFSET_1 + dTA
+    KA = OFFSET_2 + dKA
+    HA = OFFSET_3 + theta2
+    return TA, KA, HA
+
+
+def move_to(x, y, z):
+    """Move the foot to (x, y, z). Returns False if the point is unreachable."""
+    try:
+        theta0, theta1, theta2 = inverse_kinematics(x, y, z)
+    except (ValueError, ZeroDivisionError):
+        print(f"  warning: ({x:.1f}, {y:.1f}, {z:.1f}) is unreachable, skipped")
+        return False
+    TA, KA, HA = joints_to_servos(theta0, theta1, theta2)
+    kit.servo[THIGH_CH].angle = clamp(TA)
+    kit.servo[KNEE_CH].angle = clamp(KA)
+    kit.servo[HIP_CH].angle = clamp(HA)
+    return True
+
+
+def interpolate_segment(p0, p1, n):
+    """Return n evenly spaced points between p0 and p1, followed by p1 itself.
+
+    The start point p0 is NOT included (the leg is already there), so
+    consecutive segments chain together without duplicate points.
+    """
+    points = []
+    for i in range(1, n + 2):          # i = 1 .. n+1; the last one equals p1
+        t = i / (n + 1)
+        points.append(tuple(a + (b - a) * t for a, b in zip(p0, p1)))
+    return points
+
+
+def build_path(waypoints, n, closed=True):
+    """Expand waypoints into a dense path with n extra points per segment.
+
+    closed=True also adds the segment from the last waypoint back to the
+    first, so the looping motion stays smooth at the wrap-around.
+    Returns a list of (point, is_waypoint) pairs.
+    """
+    if len(waypoints) == 1:
+        return [(waypoints[0], True)]
+
+    path = []
+    pairs = list(zip(waypoints, waypoints[1:]))
+    if closed:
+        pairs.append((waypoints[-1], waypoints[0]))
+
+    for p0, p1 in pairs:
+        segment = interpolate_segment(p0, p1, n)
+        path.extend((p, False) for p in segment[:-1])
+        path.append((segment[-1], True))
+    return path
+
+
+DEFAULT_N = 10
+
+
+def parse_input(line):
+    """Parse '[x,y,z;x,y,z;...;n]' into (waypoints, n).
+
+    Points are separated by ';' and coordinates by ',' (or spaces).
+    The brackets are optional. If the last item is a single number it is
+    used as n (interpolated points per segment); otherwise n = DEFAULT_N.
+    Raises ValueError with a readable message on bad input.
+    """
+    items = [s.strip() for s in line.strip().strip("[]").split(";") if s.strip()]
+    if not items:
+        raise ValueError("no input")
+
+    n = DEFAULT_N
+    if len(items[-1].replace(",", " ").split()) == 1:
+        try:
+            n = int(items.pop().strip())
+        except ValueError:
+            raise ValueError("n must be a whole number")
+        if n < 0:
+            raise ValueError("n must be >= 0")
+
+    points = []
+    for i, item in enumerate(items, start=1):
+        try:
+            x, y, z = map(float, item.replace(",", " ").split())
+        except ValueError:
+            raise ValueError(f"point {i} ('{item}') needs exactly three numbers")
+        points.append((x, y, z))
+
+    if not points:
+        raise ValueError("need at least one point")
+    return points, n
+
+
+def read_input():
+    """Prompt until a valid one-line input is given. Returns (waypoints, n)."""
+    print("Enter everything on one line: [x,y,z;x,y,z;...;n]")
+    print("  x,y,z in mm, points separated by ';', last number = n")
+    print("  (interpolated points between waypoints), e.g. [60,0,-120;80,0,-100;10]")
+    while True:
+        line = input("> ")
+        try:
+            return parse_input(line)
+        except ValueError as e:
+            print(f"  {e}, try again")
+
+
+if __name__ == "__main__":
+    waypoints, n = read_input()
+    path = build_path(waypoints, n)
+    print(f"\n{len(waypoints)} waypoints, n={n} -> {len(path)} steps per loop. "
+          "Ctrl+C to stop.\n")
+    try:
+        while True:
+            for point, is_waypoint in path:
+                move_to(*point)
+                time.sleep(STEP_DELAY)
+                if is_waypoint and WAYPOINT_PAUSE:
+                    time.sleep(WAYPOINT_PAUSE)
+    except KeyboardInterrupt:
+        print("\nStopped.")
